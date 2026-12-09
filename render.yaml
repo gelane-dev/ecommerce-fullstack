@@ -1,0 +1,26 @@
+# Blueprint do Render: API FastAPI via backend/Dockerfile (plano grátis).
+# Os valores marcados com sync: false são pedidos no painel ao criar o serviço.
+services:
+  - type: web
+    name: ecommerce-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /docs
+    autoDeploy: true
+    envVars:
+      - key: DATABASE_URL # connection string do Neon (com sslmode=require)
+        sync: false
+      - key: CORS_ORIGINS # URL do frontend na Vercel, sem barra no final
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ALGORITHM
+        value: HS256
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false

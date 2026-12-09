@@ -15,8 +15,8 @@ flowchart LR
 
 | Módulo | Responsabilidade |
 |--------|------------------|
-| `main.py` | Cria o `FastAPI`, configura CORS (`http://localhost:5173`, `http://127.0.0.1:5173`) e inclui os routers |
-| `core/config.py` | Lê variáveis de ambiente (`python-dotenv`), exige `SECRET_KEY` e monta `DATABASE_URL` |
+| `main.py` | Cria o `FastAPI`, configura CORS com as origens de `CORS_ORIGINS` (padrão `http://localhost:5173`, `http://127.0.0.1:5173`) e inclui os routers |
+| `core/config.py` | Lê variáveis de ambiente (`python-dotenv`), exige `SECRET_KEY`, usa `DATABASE_URL` se definida (senão monta a partir de `DB_*`) e lê `CORS_ORIGINS` |
 | `core/database.py` | `engine`, `SessionLocal`, `Base` (DeclarativeBase) |
 | `core/security.py` | Hash/verificação de senha (bcrypt) e criação/decodificação de JWT (expira em 60 min) |
 | `dependencies.py` | `get_db`, `obter_usuario_atual` (HTTPBearer), `exigir_admin` |
