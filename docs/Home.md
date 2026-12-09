@@ -2,7 +2,7 @@
 
 E-commerce full stack de estudo/portfólio ("White Pony" no frontend): API REST em FastAPI + PostgreSQL e SPA em React + Vite.
 
-> Ponto de entrada da documentação técnica. Pode ser lida no GitHub ou aberta como vault no [Obsidian](https://obsidian.md) (abra a pasta `docs/`).
+> Ponto de entrada da documentação técnica.
 
 ## Notas
 
@@ -25,4 +25,3 @@ E-commerce full stack de estudo/portfólio ("White Pony" no frontend): API REST 
 
 - Código e mensagens em português; alguns campos herdados em inglês (`name`, `role`).
 - Commits no padrão Conventional Commits em português (`feat(produtos): ...`).
-- Informação não confirmada no código é marcada como **Not verified**.

@@ -50,7 +50,7 @@ erDiagram
 ## Observações
 
 - A tabela de produtos se chama `produto` (singular); as demais estão no plural.
-- `role`: `"cliente"` (padrão) ou `"admin"`. Não há endpoint para promover admin — feito direto no banco (**Not verified** qual procedimento é usado).
+- `role`: `"cliente"` (padrão) ou `"admin"`. Não há endpoint para promover admin — é feito direto no banco.
 - `status` é o enum Postgres `statuspedido`; o banco guarda os **nomes** (`PENDENTE`, `PAGO`, `ENVIADO`, `CANCELADO`) e a API expõe os **valores** em minúsculas.
 - `preco_unitario` congela o preço do produto no momento do pedido.
 - Não há `ON DELETE CASCADE`: excluir um produto referenciado por `itens_pedidos` viola a FK e a API responde 409, preservando o histórico de pedidos.
