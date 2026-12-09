@@ -4,6 +4,10 @@ Aplicação de e-commerce desenvolvida como projeto de estudo e portfólio, com 
 
 O projeto tem como objetivo aplicar conceitos de desenvolvimento backend, autenticação, autorização, modelagem de dados, regras de negócio, gerenciamento de estoque e integração entre frontend e backend.
 
+**Demonstração:** [ecommerce-fullstack-tan.vercel.app](https://ecommerce-fullstack-tan.vercel.app) · API: [ecommerce-api-x0jp.onrender.com/docs](https://ecommerce-api-x0jp.onrender.com/docs)
+
+> A API roda no plano gratuito do Render e hiberna sem uso: o primeiro acesso pode levar cerca de 1 minuto.
+
 > **Status:** em desenvolvimento. O backend possui autenticação, perfil de usuário, produtos e pedidos implementados e cobertos por testes. O frontend integra catálogo, detalhes do produto, carrinho, pedidos, perfil e área administrativa. Também pode ser executado com Docker Compose.
 
 ## Tecnologias
@@ -254,7 +258,7 @@ A pasta [`docs/`](docs/Home.md) reúne a documentação técnica: arquitetura, e
 - [ ] Implementar recuperação de senha.
 - [ ] Continuar revisando tratamento de erros, configurações e segurança.
 - [ ] Adicionar capturas de tela da aplicação funcionando.
-- [ ] Configurar e validar uma demonstração publicada.
+- [x] Configurar e validar uma demonstração publicada (Vercel, Render e Neon).
 - [ ] Atualizar a documentação conforme as funcionalidades forem concluídas.
 
 ## Objetivos de aprendizado
