@@ -1,5 +1,7 @@
 # E-commerce Full Stack
 
+[![CI](https://github.com/gelane-dev/ecommerce-fullstack/actions/workflows/ci.yml/badge.svg)](https://github.com/gelane-dev/ecommerce-fullstack/actions/workflows/ci.yml)
+
 Aplicação de e-commerce desenvolvida como projeto de estudo e portfólio, com uma API REST em Python e FastAPI, banco de dados PostgreSQL e uma interface web em React.
 
 O projeto tem como objetivo aplicar conceitos de desenvolvimento backend, autenticação, autorização, modelagem de dados, regras de negócio, gerenciamento de estoque e integração entre frontend e backend.

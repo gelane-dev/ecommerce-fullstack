@@ -66,6 +66,15 @@ docker compose up --build   # Postgres no host :5433, API no host :8001
 
 O container da API aplica `alembic upgrade head` ao iniciar e espera o Postgres ficar saudável. O banco do Compose usa o volume `backend_postgres_data`, separado do Postgres local. A API do Compose usa a porta 8001, então pare o uvicorn local antes.
 
+## Integração contínua (GitHub Actions)
+
+`.github/workflows/ci.yml` roda em todo push na `main` e em pull requests:
+
+- **backend:** sobe um Postgres 18 temporário, aplica `alembic upgrade head` num banco vazio e roda `pytest` no banco `ecommerce_test`. Usa só valores de CI (nenhum segredo do repositório).
+- **frontend:** `npm ci`, `npm run lint`, `npm test` e `npm run build` com Node 22.
+
+O deploy continua automático no Render e na Vercel a cada push; o CI só valida.
+
 ## Deploy (Vercel + Render + Neon)
 
 Arquivos: `render.yaml` (Blueprint do Render, raiz), `frontend/vercel.json` (rewrite da SPA para `index.html`), `frontend/.env.example`.
